@@ -1,5 +1,5 @@
 Welcome to the library wiki!
-
+![友福图书馆](https://library.ufutx.com/imgs/mp_library.jpg)
 # 导航
 ## 首页
 ### 导航页
